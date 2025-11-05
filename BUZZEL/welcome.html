@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bootstrap Exam" />
+
+  <!-- For Site Tab -->
+  <link rel="shortcut icon" href="imgs/furniture/logo2.jpg" type="image/x-icon" />
+  <title>BUZZEL</title>
+
+  <!-- Bootstrap - Font Awesome - Styling -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/all.min.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/media.css" />
+
+<!-- vanta -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+
+
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar-example">
+  <div class="landing-page">
+    <div class="icon vh-100 d-flex justify-content-center align-items-center">
+      <i class="fa-solid fa-circle-notch fa-spin fa-7x"></i>
+    </div>
+  </div>
+
+  <!-- 
+	============================
+			Start NavBar
+	============================
+	-->
+
+  <nav id="navbar-example" class="main-nav navbar navbar-expand-lg position-absolute w-100">
+    <div class="container-fluid container-md">
+      <a class="navbar-brand text-uppercase" href="#home" aria-label="home">
+        <!-- <h1> saifco furniture</h1> -->
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="open-menu"><i class="fa-solid fa-bars"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item ps-4 py-4">
+            <a class="nav-link active" aria-current="page" aria-label="home" href="#home">Home</a>
+          </li>
+          <li class="nav-item ps-4 py-4">
+            <a class="nav-link" aria-label="about" href="#about">About</a>
+          </li>
+          <li class="nav-item ps-4 py-4">
+            <a class="nav-link" aria-label="services" href="#services">Services</a>
+          </li>
+          <li class="nav-item ps-4 py-4">
+            <a class="nav-link" aria-label="portfolio" href="#portfolio">Works</a>
+          </li>
+          
+          </li>
+          <li class="nav-item ps-4 py-4">
+            <a class="nav-link" aria-label="our-team" href="#our-team">Buzzel offers</a>
+          </li>
+          <li class="nav-item ps-4 py-4">
+            <a class="nav-link" aria-label="contact" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item ps-4 py-4">
+            <button id="logOut" onclick="logOut()" class="btn btn-info">LogOut</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 
+		============================
+						End NavBar
+		============================
+	-->
+  <!-- 
+		============================
+						Start Header
+		============================
+	-->
+
+  <div data-bs-spy="scroll" data-bs-target="#white">
+    <header id="home"  class="main-header vh-100 text-white d-flex justify-content-center align-items-center position-relative">
+
+ 
+     
+     
+      <div class="inner w-100">
+        <div
+          class="caption w-100 text-capitalize d-flex justify-content-center align-items-center flex-column text-center">
+          <h2>BUZZEL</h2>
+          <div class="animated">
+            <p>ابدا نجاحك من هنا</p>
+          </div>
+          <ul class="social-icon ps-0 d-flex justify-content-center align-items-center">
+            <li class="rounded-circle p-2 m-1 d-flex justify-content-center align-items-center">
+              <a href="https://www.facebook.com/share/1CGo2Kn3Ap/" aria-label="facebook" class="text-white">
+                <i class="fa-brands fa-facebook"></i></a>
+            </li>
+            <li class="rounded-circle p-2 m-1 d-flex justify-content-center align-items-center">
+              <a href="https://x.com/?lang=ar" aria-label="Twitter" class="text-white">
+                <i class="fa-brands fa-twitter"></i></a>
+            </li>
+            <li class="rounded-circle p-2 m-1 d-flex justify-content-center align-items-center">
+              <a href="https://www.linkedin.com/learning-login/" aria-label="linkedin" class="text-white">
+                <i class="fa-brands fa-linkedin-in"></i></a>
+            </li>
+            <li class="rounded-circle p-2 m-1 d-flex justify-content-center align-items-center">
+              <a href="https://www.behance.net/" aria-label="behance" class="text-white">
+                <i class="fa-brands fa-behance"></i></a>
+            </li>
+            <li class="rounded-circle p-2 m-1 d-flex justify-content-center align-items-center">
+              <a href="https://www.youtube.com/" aria-label="youtube" class="text-white">
+                <i class="fa-brands fa-youtube"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+
+
+          <!-- تفعيل التأثير على العنصر #home -->
+          <script>
+            VANTA.BIRDS({
+              el: "#home",
+              mouseControls: true,
+              touchControls: true,
+              gyroControls: false,
+              minHeight: 200.00,
+              minWidth: 200.00,
+              scale: 1.00,
+              scaleMobile: 1.00,
+              backgroundColor: 0x000000, // أسود أنيق
+              color1: 0xffffff, // لون الطيور الأبيض
+              color2: 0xffd700, // لون إضافي ذهبي خفيف
+              quantity: 3, // عدد الطيور
+              separation: 50.00,
+              alignment: 50.00,
+              cohesion: 50.00
+            });
+          </script>
+    </header>
+    <nav id="white" class="white-nav navbar navbar-expand-lg w-100 shadow-lg position-fixed top-0">
+      <div class="container-fluid container-md">
+        <a class="navbar-brand text-uppercase" href="#home" aria-label="home">
+          <h5 class="fw-bold mb-0">B U Z Z L E</h5>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="open-menu text-black"><i class="fa-solid fa-bars"></i></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item ps-4 py-2">
+              <a class="nav-link text-white active" aria-current="page" aria-label="home" href="#home">Home</a>
+            </li>
+            <li class="nav-item ps-4 py-2">
+              <a class="nav-link" aria-label="about" href="#about">About</a>
+            </li>
+            <li class="nav-item ps-4 py-2">
+              <a class="nav-link" aria-label="services" href="#services">Services</a>
+            </li>
+            <li class="nav-item ps-4 py-2">
+              <a class="nav-link" aria-label="portfolio" href="#portfolio">Works</a>
+            </li>
+           
+            </li>
+            <li class="nav-item ps-4 py-2">
+              <a class="nav-link" aria-label="our-team" href="#our-team">Buzzel offers</a>
+            </li>
+            <li class="nav-item ps-4 py-2">
+              <a class="nav-link" aria-label="contact" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ps-4 py-4">
+              <button id="logOut" onclick="logOut()" class="btn btn-info">LogOut</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 
+	============================
+				End Header
+	============================
+	-->
+
+    <!--
+==============================
+			Start Main
+============================== 
+-->
+
+    <main>
+      <!-- 
+	============================
+				Start About
+
+
+	============================
+	-->
+
+      <section id="about" class="about py-5">
+        <div class="container my-5">
+          <div class="row">
+            <picture class="img-about col-lg-5 position-relative">
+              <img src="./imgs/BUZEL-IMG/HOME.jpeg" alt="Daniels" />
+            </picture>
+            <div class="content col-lg-7">
+              <div class="title">
+                <h2 style="text-align: right">عن الصفحة</h2>
+                <p style="font-size: 20px; text-align: right">
+              
+                </p>
+              </div>
+              <p style="font-size: 20px; text-align: right">
+                
+ هي الوجهة الأولى لمن يبحث عن التميز في عالم الخدمات الرقمية العصرية.<span>B U Z Z L E</span> 
+                <br />
+                <br />
+                . نقدم حلولًا متكاملة تشمل تصميم المواقع، إنتاج المحتوى المرئي
+                <br />
+                والتسويق الذكي، بالإضافة إلى خدمات أخرى مصممة بعناية لتناسب متطلبات كل عميل على حدة
+                <br />
+         
+                <br />
+                . نؤمن بأن الأناقة في التفاصيل، والمرونة في التنفيذ، والتفاوض بشفافية، هي مفاتيح النجاح، لذلك نصنع لكل مشروع هوية تليق به، وتفوق التوقعات
+              </p>
+              <div class="prog">
+                <div class="progress mb-4" role="progressbar" aria-label="Success example" aria-valuenow="25"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-dark text-white" style="width: 95%; border-radius: 5px">
+                    <span>الدقة والسرعة فى اداء العمل</span>
+                    <span>95%</span>
+                  </div>
+                </div>
+                <div class="progress mb-4" role="progressbar" aria-label="Info example" aria-valuenow="50"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-dark text-white" style="width: 80%; border-radius: 5px">
+                    <span>قابلية التفاوض فى تغير اناقة  التصميم</span>
+                    <span>90%</span>
+                  </div>
+                </div>
+                <div class="progress mb-4" role="progressbar" aria-label="Warning example" aria-valuenow="75"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-dark text-white" style="width: 90%; border-radius: 5px">
+                    <span>جميع الافكار العصرية</span>
+                    <span>90%</span>
+                  </div>
+                </div>
+              </div>
+              <div class="py-4">
+                <button type="button" class="btn spacial btn-dark px-4">
+                  سياسة الخصوصية
+                </button>
+                <button type="button" class="btn btn-outline-dark px-4">
+                  تواصل معنا
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 
+	============================
+				End About
+	============================
+	-->
+
+      <!-- 
+	============================
+			Start Services
+	============================
+	-->
+
+      <section id="services" class="services py-5">
+        <div class="container">
+          <header class="text-center">
+            <h2 class="text-capitalize">الخدمات</h2>
+          </header>
+          <div class="cards row py-5">
+            <div class="item col-md-6 col-lg-4 gy-4">
+              <div
+                class="inner rounded-1 shadow d-flex justify-content-center align-items-center text-center flex-column bg-white py-5 px-4">
+                <div class="icon rounded-circle d-flex justify-content-center align-items-center">
+                  <i class="fas fa-globe"></i>
+                </div>
+                <h2 class="text-capitalize">website</h2>
+                <p class="mb-0">
+                
+ نؤمن بأن كل فكرة عظيمة تستحق أن تُرى على أرض الواقع. لذلك نبدأ من رؤيتك، ونحول أفكارك إلى مواقع إلكترونية تنبض بالحياة — مواقع تعكس هويتك، وتخدم أهدافك بدقة. نعتمد على أحدث تقنيات التصميم والتطوير لنخلق تجربة سلسة، جذابة، وسريعة الاستجابة على جميع الأجهزة. كل تفصيلة نعمل عليها تُبنى بناءً على رؤيتك، لنقدم لك موقعًا فريدًا، قابلًا للتوسع، وجاهزًا لتحقيق نتائج ملموسة في عالمك
+                </p>
+              </div>
+            </div>
+            <div class="item col-md-6 col-lg-4 gy-4">
+              <div
+                class="inner rounded-1 shadow d-flex justify-content-center align-items-center text-center flex-column bg-white py-5 px-4">
+                <div class="icon rounded-circle d-flex justify-content-center align-items-center">
+                  <i class="fas fa-bullhorn"></i>
+                </div>
+                <h2 class="text-capitalize">Marketing</h2>
+                <p class="mb-0">
+                
+ نخلق التأثير من الفكرة حتى آخر إطار. نقدم خدمات تسويق رقمي ذكية تستهدف جمهورك بدقة، وتبني ولاءً حقيقياً لعلامتك من خلال استراتيجيات مدروسة، محتوى فعّال، وحملات تحقق نتائج ملموسة. أما في عالم المونتاج، فنحوّل كل مشهد إلى قصة مرئية نابضة بالحياة، بتقنيات احترافية وجودة عالية تُبرز رسالتك بأقوى صورة. ندمج بين الإبداع والتحليل، لنقدم لك حلولًا متكاملة تصنع الفرق وتحقق الانتشار.
+                </p>
+              </div>
+            </div>
+            <div class="item col-md-6 col-lg-4 gy-4">
+              <div
+                class="inner rounded-1 shadow d-flex justify-content-center align-items-center text-center flex-column bg-white py-5 px-4">
+                <div class="icon rounded-circle d-flex justify-content-center align-items-center">
+                  <i class="fas fa-clapperboard"></i>
+                </div>
+                <h2 class="text-capitalize">Montage</h2>
+                <p class="mb-0">
+                 
+                   لا نكتفي بترتيب اللقطات… نحن نروي قصة. نقدم خدمات مونتاج احترافية تحول أي محتوى مرئي إلى تجربة بصرية متكاملة، نابضة بالحياة، وتُعبّر بدقة عن رسالتك. نستخدم أحدث التقنيات والأساليب الفنية لنُخرج كل فيديو بأعلى جودة، مع مؤثرات بصرية وصوتية تضيف له طابعاً فريداً. سواء كنت تبحث عن فيديو ترويجي، إعلاني، أو توثيقي، نحن نجعل كل ثانية تُحدث فرقًا
+                </p>
+              </div>
+            </div>
+            <div class="item col-md-6 col-lg-4 gy-4">
+              <div
+                class="inner rounded-1 shadow d-flex justify-content-center align-items-center text-center flex-column bg-white py-5 px-4">
+                <div class="icon rounded-circle d-flex justify-content-center align-items-center">
+                  <i class="fas fa-star"></i>
+                </div>
+                <h2 class="text-capitalize">Reviews</h2>
+                <p class="mb-0">
+                   نؤمن أن صوت العميل هو أقوى دليل على جودة ما نقدمه. لذلك نولي اهتمامًا خاصًا بجمع الريفيوهات والتجارب الحقيقية من عملائنا بعد كل خدمة. كل مراجعة تمثل شهادة ثقة، وكل تعليق هو فرصة لتحسين وتطوير أدائنا. رضا العميل لا يُقاس بالكلمات فقط، بل بتجربة واقعية تنعكس في تقييم صادق، ونحن نفخر بأننا نُقدم خدمات تترك انطباعًا يستحق
+                </p>
+              </div>
+            </div>
+            <div class="item col-md-6 col-lg-4 gy-4">
+              <div
+                class="inner rounded-1 shadow d-flex justify-content-center align-items-center text-center flex-column bg-white py-5 px-4">
+                <div class="icon rounded-circle d-flex justify-content-center align-items-center">
+                  <i class="fas fa-video"></i>
+                </div>
+                <h2 class="text-capitalize">Videos</h2>
+                <p class="mb-0">
+                  نؤمن بأن الفيديو هو أقوى وسيلة لنقل الرسالة بصريًا. نقدم خدمات إنتاج فيديوهات عالية الجودة، تبدأ من الفكرة والسكريبت، مرورًا بالتصوير والمونتاج، وصولًا إلى إخراج بصري يبهر جمهورك ويُجسد هويتك. سواء كنت بحاجة إلى فيديو إعلاني، ترويجي، تعريفي أو محتوى مخصص للسوشيال ميديا، نضمن لك إنتاجًا احترافيًا يجمع بين الإبداع والتأثير، ويحقق لك نتائج ملموسة.
+                </p>
+              </div>
+            </div>
+            <div class="item col-md-6 col-lg-4 gy-4">
+              <div
+                class="inner rounded-1 shadow d-flex justify-content-center align-items-center text-center flex-column bg-white py-5 px-4">
+                <div class="icon rounded-circle d-flex justify-content-center align-items-center">
+                  <i class="fas fa-book"></i>
+                </div>
+                <h2 class="text-capitalize">Courses</h2>
+                <p class="mb-0">
+                  نؤمن أن التعلم هو أول خطوة نحو التميز، لذلك نقدم مجموعة من الكورسات المتنوعة المصممة بعناية لتناسب مختلف المستويات  من المهارات التقنية والإبداعية، إلى مجالات التسويق، التصميم، البرمجة، والتطوير الشخصي — نوفر محتوى تعليمي عملي، محدث، ويُقدَّم بأسلوب مبسط وسلس. كل دورة نُقدمها تهدف إلى تمكينك بالمعرفة التي تحتاجها للانطلاق بثقة في مجالك 
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 
+	============================
+			End Services
+	============================
+	-->
+      <!-- 
+	============================
+			Start Portfolio
+	============================
+	-->
+      <section id="portfolio" class="portfolio py-5">
+        <div class="container my-5">
+          <header class="text-center">
+            <h2 class="text-capitalize">الاعمال</h2>
+          </header>
+          <div class="cards pt-5 row">
+            <div class="links pb-4 col-12">
+              <ul class="nav nav-pills mb-3 d-flex justify-content-center" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="pills-all-tab" data-bs-toggle="pill" data-bs-target="#pills-all"
+                    type="button" role="tab" aria-controls="pills-all" aria-selected="true">
+                    Marketing
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="pills-brand-tab" data-bs-toggle="pill" data-bs-target="#pills-brand"
+                    type="button" role="tab" aria-controls="pills-brand" aria-selected="false">
+                    Website
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="pills-design-tab" data-bs-toggle="pill" data-bs-target="#pills-design"
+                    type="button" role="tab" aria-controls="pills-design" aria-selected="false">
+                    Courses
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="pills-graphic-tab" data-bs-toggle="pill" data-bs-target="#pills-graphic"
+                    type="button" role="tab" aria-controls="pills-graphic" aria-selected="false">
+                    Reviews
+                  </button>
+                </li>
+              </ul>
+              <div class="tab-content" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="pills-all" role="tabpanel" aria-labelledby="pills-all-tab"
+                  tabindex="0">
+                  <div class="row">
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/13.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/14.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/15.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/12.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/10.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/9.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/8.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد</span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/7.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد</span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/14.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد</span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                 
+                    
+                    
+                  
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="pills-brand" role="tabpanel" aria-labelledby="pills-brand-tab"
+                  tabindex="0">
+                  <div class="row">
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/4-1.png" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/4-2.jpg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/4-3.jpg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/4-4.jpg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/4-5.jpeg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="./imgs/BUZEL-IMG/4-6.PNG" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+
+                </div>
+                <div class="tab-pane fade" id="pills-design" role="tabpanel" aria-labelledby="pills-design-tab"
+                  tabindex="0">
+                  <div class="row">
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/4.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/50.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/54.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/53.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/52.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/51.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/17.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/3.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="pills-graphic" role="tabpanel" aria-labelledby="pills-graphic-tab"
+                  tabindex="0">
+                  <div class="row">
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/1.jpg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/7.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/15.jpg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/69.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/68.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/67.jpg" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/66.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/65.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/64.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/63.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/62.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/61.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="item col-md-6 col-lg-4 gy-4">
+                      <div class="inner overflow-hidden position-relative">
+                        <picture>
+                          <img class="w-100" src="imgs/furniture/60.webp" alt="portfolio" />
+                        </picture>
+                        <div class="overlay m-1 d-flex justify-content-center align-items-center flex-column">
+                          <span class="text-uppercase">اكتشف المزيد </span>
+                          <ul class="d-flex justify-content-center align-items-center ps-0">
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-chain-broken"></i>
+                            </li>
+                            <li class="m-1 rounded-circle d-flex justify-content-center align-items-center">
+                              <i class="fa fa-search-plus"></i>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 
+	============================
+			End Portfolio
+	============================
+	-->
+      <!-- 
+	============================
+			Start Slider
+	============================
+	-->
+      <div class="container py-5" data-bs-ride="carousel">
+        <div id="carouselExample" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active rounded-3 overflow-hidden">
+              <img src="./imgs/BUZEL-IMG/2.jpeg" class="d-block w-100" alt="..." />
+            </div>
+            <div class="carousel-item rounded-3 overflow-hidden">
+              <img src="./imgs/BUZEL-IMG/3.jpeg" class="d-block w-100" alt="..." />
+            </div>
+            <div class="carousel-item rounded-3 overflow-hidden">
+              <img src="./imgs/BUZEL-IMG/HOME.jpeg" class="d-block w-100" alt="..." />
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 
+	============================
+			End Slider
+	============================
+	-->
+      <!-- 
+		===========================
+					Start Out-Team
+		============================
+	-->
+      <section id="our-team" class="our-team py-5">
+        <div class="container team-section">
+          <header class="text-center pb-5">
+            <h2 class="text-capitalize">  B U Z Z L EOFFERS    </h2>
+          </header>
+          <div class="row pt-5">
+            <div class="col-md-6 col-lg-4 team-member mb-4">
+              <div class="inner position-relative">
+                <img class="productImg" src="./imgs/BUZEL-IMG/4.jpeg" alt="John Doe" />
+                <div class="overlay d-flex justify-content-center align-items-center">
+                  <button id="showLandingPage" class="btn btn-success fw-bold">
+                    <a href="page1.html" class="text-white">التفاصيل</a>
+                  </button>
+                </div>
+              </div>
+              <div class="title py-4 text-white text-center rounded-bottom">
+                <p class="team-name">تصمييم مواقع احترافية</p>
+                <p class="team-title mb-0">وبخصم يصل الي %50</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 team-member mb-4">
+              <div class="inner position-relative">
+                <img src="./imgs/BUZEL-IMG/222.jpeg" alt="Dave Wood" />
+                <div class="overlay d-flex justify-content-center align-items-center">
+                  <button id="showLandingPage" class="btn btn-success fw-bold">
+                    <a href="page2.html" class="text-white">التفاصيل</a>
+                  </button>
+                </div>
+              </div>
+              <div class="title py-4 text-white text-center rounded-bottom">
+                <h2 class="team-name">كورسات متنوعه </h2>
+                <p class="team-title mb-0">وبخصم حقيقي %30</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4 team-member mb-4">
+              <div class="inner position-relative">
+                <img src="./imgs/BUZEL-IMG/7.jpeg" alt="Claire Chedd" />
+                <div class="overlay d-flex justify-content-center align-items-center">
+                  <button id="showLandingPage" class="btn btn-success fw-bold">
+                    <a href="page3.html" class="text-white">التفاصيل</a>
+                  </button>
+                </div>
+              </div>
+              
+              <div class="title py-4 text-white text-center rounded-bottom">
+                <br>
+                <h2 class="team-name">تصوير واخراج</h2>
+               
+              
+                <p class="team-title mb-0">وخصومات تصل الي %20</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 
+		============================
+					End Out-Team
+		============================
+	-->
+      <!-- 
+		============================
+					Start Contact-us
+		============================
+	-->
+
+      <section id="contact" class="contact py-5">
+        <div class="container contact-section">
+          <header class="text-center pb-5">
+            <h2 class="text-capitalize">contact us.</h2>
+          </header>
+          <div class="row contact-info text-center mx-3">
+            <div class="col-md-4 mb-3">
+              <div class="inner py-4">
+                <div class="icon m-auto mb-4">
+                  <i class="fa fa-location-arrow"></i>
+                </div>
+                <h6 class="mb-2">Address</h6>
+                <p>Cairo , Egypt</p>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3">
+              <div class="inner py-4">
+                <div class="icon m-auto mb-4">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <h6 class="mb-2">Email</h6>
+                <p>Buzzel@website.com</p>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3">
+              <div class="inner py-4">
+                <div class="icon m-auto mb-4">
+                  <i class="fa fa-phone"></i>
+                </div>
+                <h6 class="mb-2">Phone</h6>
+                <p>+20 01288074221</p>
+              </div>
+            </div>
+          </div>
+          <form class="row m-2">
+            <div class="mb-3 col-md-6 col-12 mb-2 rounded-2">
+              <input type="text" placeholder="Name" class="w-100" />
+            </div>
+            <div class="mb-3 col-md-6 col-12 mb-2 rounded-2">
+              <input type="email" placeholder="Email" class="w-100" />
+            </div>
+            <div class="mb-3 col-12 mb-2 rounded-2">
+              <textarea rows="5" placeholder="Message" class="w-100"></textarea>
+            </div>
+            <div>
+              <button type="submit" class="btn btn-dark">Submit</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- 
+		============================
+					Start Contact-us
+		============================
+	-->
+    </main>
+
+    <!--
+	==============================
+					End Main
+	============================== 
+-->
+  </div>
+
+  <!--
+		==============================
+						Start Footer
+		============================== 
+	-->
+
+  <footer class="py-5">
+    <div class="container">
+      <p class="text-center mb-0">
+        Copy Right 2015 &copy; By B U Z Z L E All Rights Reserved
+      </p>
+    </div>
+  </footer>
+
+  <!--
+		==============================
+						End Footer
+		============================== 
+	-->
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/all.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
